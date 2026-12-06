@@ -1,0 +1,13 @@
+{
+  "name": "boardgame-viet-architecture",
+  "version": "1.0.0",
+  "description": "Architecture case study and runnable code samples from Boardgame Việt Online (tabletopvn.click) — a 12-game real-time multiplayer platform with 4 native/WASM AI engines and Three.js 3D mentor.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
